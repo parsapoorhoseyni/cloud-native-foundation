@@ -78,12 +78,12 @@ Runtime Security & Low-Level Security
 * [ ] CIA
 * [ ] Threat Modeling
 * [ ] AAA
-* [ ] Authentication
-* [ ] Authorization
+* [x] Authentication
+* [x] Authorization
 * [ ] OWASP Top 10
-* [ ] SQL Basics
-* [ ] Web Security Labs
-* [ ] Security Report Writing
+* [x] SQL Basics
+* [x] Web Security Labs
+* [x] Security Report Writing
 
 ---
 
