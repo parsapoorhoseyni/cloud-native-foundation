@@ -75,12 +75,12 @@ Runtime Security & Low-Level Security
 
 ## Security Fundamentals
 
-* [ ] CIA
-* [ ] Threat Modeling
-* [ ] AAA
+* [x] CIA
+* [x] Threat Modeling
+* [x] AAA
 * [x] Authentication
 * [x] Authorization
-* [ ] OWASP Top 10
+* [x] OWASP Top 10
 * [x] SQL Basics
 * [x] Web Security Labs
 * [x] Security Report Writing
