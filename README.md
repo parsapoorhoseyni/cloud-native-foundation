@@ -108,13 +108,13 @@ Runtime Security & Low-Level Security
 
 ## Docker
 
-* [ ] Docker CLI
-* [ ] Dockerfile
-* [ ] Compose
-* [ ] Networking
-* [ ] Volumes
-* [ ] Images
-* [ ] Registry
+* [x] Docker CLI
+* [x] Dockerfile
+* [x] Compose
+* [x] Networking
+* [x] Volumes
+* [x] Images
+* [x] Registry
 
 ---
 
