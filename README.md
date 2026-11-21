@@ -87,19 +87,11 @@ Runtime Security & Low-Level Security
 
 ---
 
-## Web Server Internals
-
-- [ ] nginx
-- [ ] apache
-- [ ] IIS
-
----
-
 ## Git & CI/CD
 
-* [ ] Git
-* [ ] GitHub
-* [ ] GitLab
+* [x] Git
+* [x] GitHub
+* [x] GitLab
 * [ ] GitHub Actions
 * [ ] GitLab CI
 * [ ] CI/CD Concepts
@@ -134,13 +126,13 @@ Runtime Security & Low-Level Security
 
 ## Linux Hardening
 
-* [ ] SSH
-* [ ] sudo
-* [ ] SUID
-* [ ] Permissions
-* [ ] auditd
+* [x] SSH
+* [x] sudo
+* [x] SUID
+* [x] Permissions
+* [x] auditd
 * [ ] Firewall
-* [ ] Logging
+* [x] Logging
 
 ---
 
@@ -168,20 +160,20 @@ Runtime Security & Low-Level Security
 
 ## Observability
 
-* [ ] Prometheus
-* [ ] Grafana
-* [ ] Logs
-* [ ] Metrics
-* [ ] Alerting
+* [x] Prometheus
+* [x] Grafana
+* [x] Logs
+* [x] Metrics
+* [x] Alerting
 
 ---
 
 ## Incident Response
 
-* [ ] Log Analysis
-* [ ] Process Investigation
-* [ ] Container Investigation
-* [ ] Basic Incident Workflow
+* [x] Log Analysis
+* [x] Process Investigation
+* [x] Container Investigation
+* [x] Basic Incident Workflow
 
 # 🎯 Final Goal
 
@@ -196,4 +188,4 @@ Become a security engineer capable of:
 * Contributing to Cloud-Native Security open-source projects
 
 # check portswigger-web-security repository
-- [ ] DONE
+- [x] DONE
