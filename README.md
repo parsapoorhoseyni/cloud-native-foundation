@@ -112,15 +112,15 @@ Runtime Security & Low-Level Security
 
 ## Kubernetes
 
-* [ ] Pods
-* [ ] Deployments
-* [ ] ReplicaSets
-* [ ] Services
-* [ ] ConfigMaps
-* [ ] Secrets
-* [ ] Namespaces
-* [ ] Ingress
-* [ ] kind
+- Pods
+- Deployments
+- ReplicaSets
+- Services
+- ConfigMaps
+- Secrets
+- Namespaces
+- Ingress
+- kind
 
 ---
 
@@ -149,12 +149,12 @@ Runtime Security & Low-Level Security
 
 ## Kubernetes Security
 
-* [ ] RBAC
-* [ ] Pod Security
-* [ ] NetworkPolicy
-* [ ] securityContext
-* [ ] Secrets
-* [ ] Admission Controllers
+- RBAC
+- Pod Security
+- NetworkPolicy
+- securityContext
+- Secrets
+- Admission Controllers
 
 ---
 
